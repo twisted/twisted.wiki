@@ -1,6 +1,6 @@
 Twisted is an asynchronous networking framework written in Python, supporting TCP, UDP, multicast, SSL/TLS, serial communication and more. It is used by most of the servers, clients and protocols that are part of other [wiki:TwistedProjects Twisted projects].
 
-A full API reference of Twisted and all subprojects is available.
+A full [http://twistedmatrix.com/documents/current/api/ API] reference of Twisted and all subprojects is available.
 
 Twisted contains a number of modules:
 
