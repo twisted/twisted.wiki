@@ -1,3 +1,7 @@
+If you want to become a developer, it is important to understand that all your contributions (including those initial patches you send to the bug tracker) will have to licenced under the MIT licence.
+
+Patches should be submitted in diff -u format so they're easy to read.
+
 == The Matrix ==
 
   Glyph "Glyph" Lefkowitz : glyph (at) twistedmatrix.com::
