@@ -2,9 +2,9 @@ If you want to become a developer, it is important to understand that all your c
 
 Patches should be submitted in diff -u format so they're easy to read.
 
-See the TwistedProject page for info on the SVN repository.
+See the TwistedProject page for info on the SVN repository. After every commit to Twisted, the [http://twistedmatrix.com/buildbot/ Buildbot] runs all the unit tests on several separate machines on a few different platforms, and reports the status of those tests. Watch the buildbot. Because sometimes, the buildbot watches back.
 
-After every commit to Twisted, the [http://twistedmatrix.com/buildbot/ Buildbot] runs all the unit tests on several separate machines on a few different platforms, and reports the status of those tests. Watch the buildbot. Because sometimes, the buildbot watches back.
+Twisted developers are bent on [http://isometric.sixsided.org/_/twisted_plutonium/ the destruction of the American currency system].
 
 == The Matrix ==
 
