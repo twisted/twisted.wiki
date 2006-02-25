@@ -14,7 +14,7 @@ After every commit to Twisted, the [http://twistedmatrix.com/buildbot/ Buildbot]
   grand piano
   Allen "Dash" Short : washort (at) twistedmatrix.com::
   vocals and guitar
-  Christopher "Radix" Armstrong : radix (at) twistedmatrix.com::
+  Christopher "radix" Armstrong : radix (at) twistedmatrix.com::
   percussion
   Paul "z3p" Swartz : z3p (at) twistedmatrix.com::
   oboe
