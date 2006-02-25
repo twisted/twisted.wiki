@@ -29,3 +29,8 @@ Twisted is available under the [http://www.opensource.org/licenses/mit-license.p
 = Documentation =
 
 [http://twistedmatrix.com/projects/core/documentation/ All sorts of documentation] is available for Twisted, including a complete [http://twistedmatrix.com/documents/current/api/ API reference] of Twisted and all subprojects.
+
+= Contact = 
+
+Subscribe to the [http://twistedmatrix.com/cgi-bin/mailman/twisted-python twisted-python] mailing list or visit the #twisted channel on irc.freenode.net to ask questions.
+
