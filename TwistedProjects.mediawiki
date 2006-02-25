@@ -18,13 +18,12 @@
   Chat and Instant Messaging
   '''[wiki:TwistedLore Twisted Lore]'''::
   Documentation generator with HTML and LaTeX support
+  '''[wiki:TwistedRunner Twisted Runner]'''::
+  Process management, including an inetd server
   '''[wiki:TwistedFlow Twisted Flow]'''::
   Generator based asynchronous result flows (unmaintained)
   '''[wiki:TwistedPair Twisted Pair]'''::
   Low-level stuff (unmaintained)
-  '''[wiki:TwistedRunner Twisted Runner]'''::
-  Process management, including an inetd server
-
 
 == Projects for Other Languages ==
 
