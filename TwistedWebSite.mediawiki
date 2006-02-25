@@ -18,7 +18,7 @@ For the most recent downloads, including the core Twisted 2.1 release, visit its
 
 = What is Twisted Matrix Laboratories? =
 
-[wiki:TwistedMatrixLaboratories Twisted Matrix Laboratories] is a distributed group of [http://opensource.org/ open-source] developers working on a number of projects based around [TwistedProject Twisted].
+[wiki:TwistedMatrixLaboratories Twisted Matrix Laboratories] is a distributed group of [http://opensource.org/ open-source] developers working on a number of projects based around [wiki:TwistedProject Twisted].
 
 = Contributing =
 
