@@ -2,7 +2,7 @@
 
 = Twisted Web =
 
-Twisted web is a web server, and also provides basic HTTP client support. You may want to check out [http://divmod.org/projects/nevow Nevow], a templating toolkit designed for twisted.web, and [wiki: TwistedWeb2 Twisted Web2], the next generation Twisted web server.
+Twisted web is a web server, and also provides basic HTTP client support. You may want to check out [http://divmod.org/projects/nevow Nevow], a templating toolkit designed for twisted.web, and [wiki:TwistedWeb2 Twisted Web2], the next generation Twisted web server.
 
 Twisted Web is available under the MIT Free Software licence.
 
