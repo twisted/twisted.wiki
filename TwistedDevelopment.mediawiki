@@ -2,6 +2,8 @@ If you want to become a developer, it is important to understand that all your c
 
 Patches should be submitted in diff -u format so they're easy to read.
 
+See the TwistedProject page for info on the SVN repository.
+
 == The Matrix ==
 
   Glyph "Glyph" Lefkowitz : glyph (at) twistedmatrix.com::
