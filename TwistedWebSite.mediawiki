@@ -29,8 +29,7 @@ Want to help Twisted, but don't have any spare time? If you appreciate Twisted a
 
 {{{
 #!html
-<a href="http://www.amazon.com/exec/obidos/ASIN/0596100329/httpitamorg-20?creative=327641&amp;camp=14573&amp;link_code=as1"><img src="http://www.oreilly.com/catalog/covers/twistedadn.s.gif" /></a>
+<a href="http://www.amazon.com/exec/obidos/ASIN/0596100329/httpitamorg-20?creative=327641&camp=14573&link_code=as1"><img align="right" src="http://www.oreilly.com/catalog/covers/twistedadn.s.gif" /></a>
 }}}
-
 That's right, the first Twisted book is finally here. Thanks to Abe Fettig for writing it and O'Reilly for publishing it: Twisted is going to be much improved for it. And this is definitely the coolest O'Reilly book cover there is.
 
