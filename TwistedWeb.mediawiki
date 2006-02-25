@@ -19,5 +19,5 @@ Twisted Web is available under the MIT Free Software licence.
 
 = Contact = 
 
-Subscribe to the [http://twistedmatrix.com/cgi-bin/mailman/twisted-python twisted-python] mailing list or visit the #twisted channel on irc.freenode.net to ask questions.
+Subscribe to the [http://twistedmatrix.com/cgi-bin/mailman/twisted-web twisted-web] mailing list or visit the #twisted.web channel on irc.freenode.net to ask questions.
 
