@@ -1,6 +1,8 @@
-Twisted is an asynchronous networking framework written in Python, supporting TCP, UDP, multicast, SSL/TLS, serial communication and more. It is used by most of the servers, clients and protocols that are part of other [wiki:TwistedProjects Twisted projects].
+[[PageOutline]]
 
-A full [http://twistedmatrix.com/documents/current/api/ API] reference of Twisted and all subprojects is available.
+= Twisted =
+
+Twisted is an asynchronous networking framework written in Python, supporting TCP, UDP, multicast, SSL/TLS, serial communication and more. It is used by most of the servers, clients and protocols that are part of other [wiki:TwistedProjects Twisted projects].
 
 Twisted contains a number of modules:
 
@@ -15,3 +17,15 @@ Twisted contains a number of modules:
  * twisted.trial, a unit-testing framework; and
 
 Twisted is available under the [http://www.opensource.org/licenses/mit-license.php MIT] Free Software licence. 
+
+= Download =
+
+ * Stable: Download the latest release - 2.2.0!  [http://twistedmatrix.com/projects/core/README-sumo.txt Release announcement]
+   * [http://tmrc.mit.edu/mirror/twisted/Twisted/2.2/TwistedSumo-2006-02-12.tar.bz2 Tarball]
+   * Win32 (Python 2.3): http://tmrc.mit.edu/mirror/twisted/Twisted/2.2/Twisted_NoDocs-2.2.0.win32-py2.3.exe
+   * Win32 (Python 2.4): http://tmrc.mit.edu/mirror/twisted/Twisted/2.2/Twisted_NoDocs-2.2.0.win32-py2.4.exe
+ * Trunk: svn co svn://svn.twistedmatrix.com/svn/Twisted/trunk Twisted
+
+= Documentation =
+
+[http://twistedmatrix.com/projects/core/documentation/ All sorts of documentation] is available for Twisted, including a complete [http://twistedmatrix.com/documents/current/api/ API reference] of Twisted and all subprojects.
