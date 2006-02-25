@@ -1,1 +1,19 @@
-Welcome to the twisted wiki!
+= Welcome to Twisted's Trac =
+
+As all Wiki pages, this page is editable, this means that you can
+modify the contents of this page simply by using your
+web-browser. Simply click on the "Edit this page" link at the bottom
+of the page. WikiFormatting will give you a detailed description of
+available Wiki formatting commands.
+
+DocumentationAnalysis
+
+== Starting Points ==
+
+For a complete list of local wiki pages, see TitleIndex.
+
+== Configuration ==
+
+If you want to change this trac's configuration, be a pyramid administrator and look at /home/trac/.
+
+TwistedWebSite migration.
