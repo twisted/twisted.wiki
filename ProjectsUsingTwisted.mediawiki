@@ -40,5 +40,5 @@ Twisted is used by many open-source projects.
  * [http://crowsnest.sf.net Crow's Nest] - collect log information from various sources and to apply some filter to them in a very modular way.
  * [http://thorne.ath.cx/~stephen/software.html Trash] - a web pastebin application.
 
-Got a successful project you'd like added to this page? [mailto:twisted-python@twistedmatrix.com Mail] a brief description
+Got a successful project you'd like added to this page? Mail a brief description
 and an URL (if appropriate) to the [http://twistedmatrix.com/cgi-bin/mailman/listinfo/twisted-python twisted mailing list]!
