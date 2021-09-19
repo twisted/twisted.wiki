@@ -1,2 +1,6 @@
-* `<ReviewProcess>`_
+* `<TwistedCommunity>`_
+* `<TwistedDevelopment>`_
 * `<ContributingToTwistedLabs>`_
+* `<ReviewProcess>`_
+* `<ProjectsUsingTwisted>`_
+* `<SuccessStories>`_
